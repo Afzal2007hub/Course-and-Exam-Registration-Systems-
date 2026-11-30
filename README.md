@@ -1,8 +1,8 @@
 # Course-Reservation-and-Exam-registration-systems
 
-# Reg No:
-# Name:
-# Date:
+# Reg No:212225220065
+# Name: Mohmaed Afzal N
+# Date:30/11/2026
 
 
 # AIM:
@@ -41,7 +41,7 @@ Specifying the context and requirements of a system
 
 
 
-
+![alt text](<Screenshot 2026-11-30 215847.png>)
 
 
 
@@ -60,6 +60,7 @@ Visually express any specific needs of a system and disseminate that information
 Create detailed charts that…
 
 
+![alt text](image.png)
 
 # COMMUNICTION DIAGRAM:
 
@@ -69,6 +70,7 @@ Communication diagrams offer benefits similar to sequence diagrams, but they wil
 
 
 
+![alt text](image-1.png)
 
 # PACKAGE DIAGRAM:
 
@@ -82,6 +84,7 @@ A well-designed package diagram provides numerous benefits to those looking to c
 
 
 
+![alt text](image-2.png)
 
 
 
@@ -99,6 +102,8 @@ Describe the steps performed in a UML use case.
 
 
 
+![alt text](<Screenshot 2026-11-30 222603.png>)
+![alt text](<Screenshot 2026-11-30 222638.png>)
 
 
 # SEQUENCE DIAGRAM
@@ -120,6 +125,8 @@ Plan and understand the detailed functionality of an existing or future scenario
 
 
 
+
+![alt text](image-3.png)
 
 
 
